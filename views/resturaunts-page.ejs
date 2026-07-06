@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Restaurants</title>
+</head>
+<body>
+
+    <nav>
+        <a href="/home">Home</a> | 
+        <a href="/restaurants">Restaurants</a>
+    </nav>
+    <hr>
+
+    <h1>All Resturaunts</h1>
+
+    <% for (let resturaunt of resturaunts) { %>
+        <p>
+            <a href="/resturaunts/<%= resturaunt.id %>"><%= resturaunt.name %></a>
+        </p>
+    <% } %>
+
+</body>
+</html>
